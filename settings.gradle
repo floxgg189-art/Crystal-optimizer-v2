@@ -1,4 +1,3 @@
-rootProject.name = "crystalrecolor"
 pluginManagement {
     repositories {
         maven {
@@ -10,4 +9,4 @@ pluginManagement {
     }
 }
 
-rootProject.name = 'Crystal-optimizer-v2'
+rootProject.name = "crystalrecolor"
