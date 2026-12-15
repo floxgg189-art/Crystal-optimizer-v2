@@ -4,8 +4,9 @@ plugins {
 }
 group = project.maven_group
 version = project.version
-archivesBaseName = project.archives_base_name
-
+base {
+    archivesName = project.archives_base_name
+}
 repositories {
     // Fabric Loom adds the needed repositories automatically.
 }
