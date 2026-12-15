@@ -1,1 +1,13 @@
 rootProject.name = "crystalrecolor"
+pluginManagement {
+    repositories {
+        maven {
+            name = 'Fabric'
+            url = 'https://maven.fabricmc.net/'
+        }
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+
+rootProject.name = 'Crystal-optimizer-v2'
