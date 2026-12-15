@@ -37,9 +37,11 @@ tasks.withType(JavaCompile).configureEach {
     options.release = 21
 }
 
+def archivesBaseName = project.archives_base_name
+
 jar {
     from("LICENSE") {
-        rename { "${it}_${project.archives_base_name}" }
+        rename { "${it}_${archivesBaseName}" }
     }
 }
 
