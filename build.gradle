@@ -1,8 +1,7 @@
 plugins {
-    id 'net.fabricmc.fabric-loom-remap' version 'DEINE_LOOM_VERSION'
+    id 'net.fabricmc.fabric-loom-remap' version 'ECHTE_LOOM_VERSION'
     id 'maven-publish'
 }
-
 group = project.maven_group
 version = project.version
 archivesBaseName = project.archives_base_name
